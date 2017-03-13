@@ -7,4 +7,3 @@ The boss must always grant an extraordinary and memorable fight for the player.
 
 Good planning starts from well crafted goals that are clearly stated; and, understanding your goals is the first of four cycles — **GRIP: Goals, Research, Implement, Polish** — that all systems go through, even boss fights. And this grip is where this research will be based.
 
-![](http://prntscr.com/ej8g43)
