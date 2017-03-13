@@ -211,5 +211,6 @@ When you design a boss you need to define why the player will want beat him. You
 
 Here you can find some cool bosses
 
-(https://en.wikipedia.org/wiki/Category:Video_game_bosses)
+https://en.wikipedia.org/wiki/Category:Video_game_bosses
+
 
