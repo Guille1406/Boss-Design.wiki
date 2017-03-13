@@ -5,5 +5,5 @@ Bosses are characters that give a dramatic touch or take the player to the clima
   Bosses have personality, and can be part of the story, in fact, many boss enemies are great video game icons because of their charisma or attitude. The bosses lead masses and control the pacing of the story. Battles against them can explain a story or take place while major events occur.
 The boss must always grant an extraordinary and memorable fight for the player.
 
-Good planning starts from well crafted goals that are clearly stated; and, understanding your goals is the first of four cycles — **GRIP: Goals, Research, Implement, Polish** — that all systems go through, even boss fights. And this grip is where this research will be based.
+Here i will show how can you Design your own Boss and Boss-Battle
 
