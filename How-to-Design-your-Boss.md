@@ -1,4 +1,4 @@
-#Goals
+
 The final boss is more than just a super strong enemy. Before design a boss, you must have defined all the moves and attacks of the player. After that, you can start with three basic points:
 
 * **Learned moves**: the boss encounter is designed around the players set of moves. You don’t need to explain any new mechanic because it suppose the player have mastered.
@@ -203,7 +203,8 @@ When you design a boss you need to define why the player will want beat him. You
 * He block the way.
 * The player can drain the boss power is he beat him. 
 
+#At the end 
 
-
+Only when you have all these aspects defined is that you should start thinking about the aspect that the boss will have, and you will have a structure mounted and a path much easier to go because the skeleton is already assembled, it is only necessary to join the pieces and will practically come out alone.
 
 
