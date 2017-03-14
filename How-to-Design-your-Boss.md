@@ -7,8 +7,8 @@ The final boss is more than just a super strong enemy. Before design a boss, you
 
 Besides this, you must have to think about these aspects
 
-* Make a list with the habilities that you want to test on player: At a bare minimum, all the basic controls of your game should be on this list but often you'll want to test the player on something specific.
-* Make a list of attacks or challenges that will test that ability: Once you know the skills you want to be on the test, the next step is to get inspired and make a list of attacks that will test those skills.
+* **Make a list with the habilities that you want to test on player**: At a bare minimum, all the basic controls of your game should be on this list but often you'll want to test the player on something specific.
+* **Make a list of attacks or challenges that will test that ability**: Once you know the skills you want to be on the test, the next step is to get inspired and make a list of attacks that will test those skills.
 
 It is important for them to think about these attacks regardless of any preconceived notion of what the boss can do, or what he is.
 
