@@ -12,7 +12,7 @@ Besides this, you must have to think about these aspects
 
 It is important for them to think about these attacks regardless of any preconceived notion of what the boss can do, or what he is.
 
-##The form follows a function:
+## The form follows a function:
 
 Before drawing or establishing the physics of your character you must determine the function that will have. These decisions will determine the work of the other developers of the game; How to program it, how to text it. These decisions you must make will be:
 
