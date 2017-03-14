@@ -207,7 +207,7 @@ When you design a boss you need to define why the player will want beat him. You
 
 * Only when you have all these aspects defined is that you should start thinking about the aspect that the boss will have, and you will have a structure mounted and a path much easier to go because the skeleton is already assembled, it is only necessary to join the pieces and will practically come out alone.
 
-* Try to look at the bosses of other games, there is a high probability that you find the type of boss you want to create, and besides, after knowing the structure of a boss you can analyze the bosses of other games and learn from Your strengths and weaknesses. 
+* Try to look at the bosses of other games, there is a high probability that you find the type of boss you want to create, and besides, after knowing the structure of a boss you can analyze the bosses of other games and learn from his strengths and weaknesses. 
 
 Here you can find some cool bosses
 
